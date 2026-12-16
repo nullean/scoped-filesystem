@@ -6,24 +6,24 @@
   <!-- the library -->
   <ItemGroup>
     <PackageVersion Include="MinVer" Version="8.0.0" />
-    <PackageVersion Include="System.IO.Abstractions" Version="23.1.0" />
+    <PackageVersion Include="System.IO.Abstractions" Version="23.1.1" />
   </ItemGroup>
 
   <!-- tests -->
   <ItemGroup>
     <PackageVersion Include="AwesomeAssertions" Version="9.6.0" />
     <PackageVersion Include="GitHubActionsTestLogger" Version="3.0.6" />
-    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     <PackageVersion Include="Nullean.VsTest.Pretty.TestLogger" Version="0.11.0" />
-    <PackageVersion Include="System.IO.Abstractions.TestingHelpers" Version="23.1.0" />
+    <PackageVersion Include="System.IO.Abstractions.TestingHelpers" Version="23.1.1" />
     <PackageVersion Include="xunit" Version="2.9.3" />
-    <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.1" />
+    <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
   </ItemGroup>
 
   <!-- build/scripts -->
   <ItemGroup>
     <!-- Runna.Fs needs FSharp.Core 11.0.100 or later; it brings Proc and Proc.Fs -->
-    <PackageVersion Include="FSharp.Core" Version="11.0.101" />
+    <PackageVersion Include="FSharp.Core" Version="11.0.102" />
     <PackageVersion Include="Runna.Fs" Version="0.2.1" />
   </ItemGroup>
 </Project>
